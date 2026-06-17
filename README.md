@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+I`m Yurii, a automation engineer based in Ukraine.
+
+I automate processes in n8n for a various cases.
+
+My main tech stack: JavaScript (Node.js), SQL, express.js. Using LangChain, OpenAI, Pinecone, pgvector and ect.
+
+Live Demo: Autonomous AI Workflow Architecture: https://yurii-s4.github.io/
+
 <!--
 **yurii-s4/yurii-s4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
